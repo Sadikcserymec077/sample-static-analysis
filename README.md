@@ -105,7 +105,12 @@ PORT=4000
 npm install
 
 # 6. Create reports folders
-mkdir -p reports/json reports/pdf
+create reports folder in that create json folder and pdf folder
+like
+    backend/
+    |_reports/
+        |_json/
+        |_pdf/
 
 # 7. Start backend (development mode)
 npm run dev
